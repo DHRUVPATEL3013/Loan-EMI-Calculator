@@ -40,11 +40,11 @@ EMI = Principal / Total number of months
 2. Navigate to the project folder.
 3. Install dependencies:
 
-   npm install
+   command : npm install
 
 4. Start the development server:
 
-   npm run dev
+   command : npm run dev
 
 5. Open the local URL displayed in the terminal.
 
@@ -52,5 +52,3 @@ EMI = Principal / Total number of months
 
 The calculator uses the standard reducing balance method.
 Interest is calculated on the outstanding principal balance.
-
-This project was created as a sample development assignment.
